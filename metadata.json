@@ -1,0 +1,8 @@
+{
+  "name": "The Royal Wedding Experience - Ananya & Aarav",
+  "description": "An unforgettable luxury Indian wedding invitation experience for Ananya Sharma and Aarav Mehta, celebrating on 20 February 2027 at The Royal Palace, New Delhi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
